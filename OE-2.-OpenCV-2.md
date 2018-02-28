@@ -1,4 +1,4 @@
-Maintaining OpenCV 2.4.x
+## Maintaining OpenCV 2.4.x
 
 * Author: Vadim Pisarevsky
 * Link: TBD
