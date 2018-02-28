@@ -1,3 +1,5 @@
+Getting rid of C API in OpenCV
+
 * Author: Vadim Pisarevsky
 * Link: TBD
 * Status: **Draft**
