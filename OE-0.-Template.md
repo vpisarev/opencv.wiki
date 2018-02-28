@@ -1,4 +1,4 @@
-The template for each new OpenCV Evolution Request (
+## The template for each new OpenCV Evolution Request (put some more verbose title of the evolution proposal here)
 
 * Author: Vadim Pisarevsky (put your name and/or github login here)
 * Link: TBD (Here is the link to the corresponding feature request should be provided)
