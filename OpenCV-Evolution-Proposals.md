@@ -16,8 +16,14 @@ The pool of evolution proposals can then be used to plan GSoC projects, as the l
 * [OE 5 - ONNX Importer in DNN](Evolution-DNN-ONNX)
 * [OE 6 - Bit Exactness](Evolution-Bit-Exactness)
 * [OE 7 - Mini-Halide in OpenCV](Evolution-Mini-Halide)
-
-
-
-
- 
+* [OE 8 - New Filter Engine](Evolution-New-Filter-Engine)
+* [OE 9 - Optflow Module](Evolution-Module-Optflow)
+* [OE 10 - Stereo Module](Evolution-Module-Stereo)
+* [OE 11 - Calibration Module](Evolution-Module-Calibration)
+* [OE 12 - Tracking Module)(Evolution-Module-Tracking)
+* [OE 13 - no C API](Evolution-Remove-C-API)
+* [OE 14 - Point Cloud Module](Evolution-Module-Point-Cloud)
+* [OE 15 - Graph API Module](Evolution-Module-GAPI)
+* [OE 16 - Revised HighGUI Module](Evolution-Module-HighGUI)
+* [OE 17 - H/W Accelerated Video I/O](Evolution-Fast-VideoIO)
+* [OE 18 - Revise Samples](Evolution-Samples)
