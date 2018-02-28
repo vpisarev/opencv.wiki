@@ -19,7 +19,7 @@ The pool of evolution proposals can then be used to plan GSoC projects, as the l
 * [OE-12 - Bring Lapack back](Evolution-Lapack)
 * [OE-13 - ONNX Importer in DNN](Evolution-DNN-ONNX)
 * [OE-14 - FP16 Path in DNN](Evolution-DNN-FP16)
-* [OE-15 - Bit Exactness](Evolution-Bit-Exactness)
+* [OE-15 - Bit-Exactness](Evolution-Bit-Exactness)
 * [OE-16 - Mini-Halide in OpenCV](Evolution-Mini-Halide)
 * [OE-17 - New Filter Engine](Evolution-New-Filter-Engine)
 * [OE-18 - Optflow Module](Evolution-Module-Optflow)
