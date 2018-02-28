@@ -20,7 +20,7 @@ The pool of evolution proposals can then be used to plan GSoC projects, as the l
 * [OE 9 - Optflow Module](Evolution-Module-Optflow)
 * [OE 10 - Stereo Module](Evolution-Module-Stereo)
 * [OE 11 - Calibration Module](Evolution-Module-Calibration)
-* [OE 12 - Tracking Module)(Evolution-Module-Tracking)
+* [OE 12 - Tracking Module](Evolution-Module-Tracking)
 * [OE 13 - no C API](Evolution-Remove-C-API)
 * [OE 14 - Point Cloud Module](Evolution-Module-Point-Cloud)
 * [OE 15 - Graph API Module](Evolution-Module-GAPI)
