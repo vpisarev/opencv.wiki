@@ -8,5 +8,16 @@ The pool of evolution proposals can then be used to plan GSoC projects, as the l
 
 # The list of evolution proposals
 
+* [OE 0 - The Template](OpenCV-Evolution-Template)
+* [OE 1 - FP16 Support](Evolution-FP16)
+* [OE 2 - Add Logging](Evolution-Logging)
+* [OE 3 - Bring Lapack back](Evolution-Lapack)
+* [OE 4 - FP16 Path in DNN](Evolution-DNN-FP16)
+* [OE 5 - ONNX Importer in DNN](Evolution-DNN-ONNX)
+* [OE 6 - Bit Exactness](Evolution-Bit-Exactness)
+* [OE 7 - Mini-Halide in OpenCV](Evolution-Mini-Halide)
+
+
+
 
  
