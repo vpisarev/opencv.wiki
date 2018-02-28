@@ -17,7 +17,7 @@ OpenCV 2.4.x is still used by many people, that's why it's important to maintain
 ## Proposed solution
 
 * Keep 2.4 branch and review/accept PRs coming to it. For now (2018 Spring) we plan to do it for at least 1 more year. Later on, there can be some volunteers engaged to review the patches.
-* Define the period when 2.4 will reach the end-of-life and what it will mean for us. One possible scenario is that OpenCV core team will not create backports of various patches for 2.4. But we can still review and integrate patches from users, because it's low traffic and correspondingly low cost for us. The good moment is OpenCV 4.0 release.
+* Define the period when 2.4 will reach the end-of-life and what it will mean for us. One possible scenario is that at some point OpenCV core team will stop creating backports of various patches for 2.4. But we can still review and integrate patches from users, because it's low traffic and correspondingly low cost for us. The good moment is OpenCV 4.0 release.
 * One question to discuss is whether we should do 1-time or regular synchronization of some files in OpenCV 3.x and OpenCV 2.4.x, such as video I/O code etc. Usually, it is this non-algorithmic code that needs backports in order to support new OSes, updated APIs etc. This synchronization could simplify propagation of fixes to all OpenCV versions.
 
 ## Impact on existing code, compatibility
@@ -26,8 +26,8 @@ OpenCV 2.4.x support fades slowly, so there should be no big surprises for users
 
 ## Possible alternatives
 
-Clean up OpenCV itself so that it does not use C API anymore. But the old functionality can be retained.
+OpenCV 2.4.x decline is happening, so there is no real alternatives, there are nuances on how to do it properly.
 
 ## References
 
-1. [The related question at OpenCV Answers](http://answers.opencv.org/question/17546/opencv-will-drop-c-api-support-soon/)
+TBD
