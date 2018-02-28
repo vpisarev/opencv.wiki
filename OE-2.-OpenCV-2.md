@@ -26,7 +26,7 @@ OpenCV 2.4.x support fades slowly, so there should be no big surprises for users
 
 ## Possible alternatives
 
-OpenCV 2.4.x decline is happening, so there is no real alternatives, there are nuances on how to do it properly.
+OpenCV 2.4.x decline is happening, so there is no real alternatives, there are nuances in the deprecation process.
 
 ## References
 
