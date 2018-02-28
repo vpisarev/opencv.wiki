@@ -1,8 +1,10 @@
-* Author: Vadim Pisarevsky
-* Link: (Here is the link to the corresponding feature request should be provided)
+The template for each new OpenCV Evolution Request (
+
+* Author: Vadim Pisarevsky (put your name and/or github login here)
+* Link: TBD (Here is the link to the corresponding feature request should be provided)
 * Status: **Draft**  (the status can be **Draft**, **Open**, **WIP**, it can be **Done** or **Pending**, then the links to the corresponding pull request(s) should be supplied)
-* Platforms: which platforms the evolution request is applicable to (it can be particular CPU arch, GPU arch, OS etc.; it can be **All** in the case of cross-platform algorithms etc.)
-* Complexity: estimated complexity (certain amount of man-weeks, man-months etc.)
+* Platforms: **All** (which platforms the evolution request is applicable to; it can be particular CPU arch, GPU arch, OS etc.; it can be **All** in the case of cross-platform algorithms etc.)
+* Complexity: N/A (estimated complexity; certain amount of man-weeks, man-months etc.)
 
 ## Introduction
 
@@ -27,3 +29,6 @@ Usually, there are alternative solutions exist. What are they?
 ## References
 
 Any references that you can mention in the text above; any additional links, such as bug reports, other related feature requests or evolution proposals etc.
+
+1. [Swift Evolution Proposals](https://github.com/apple/swift-evolution/tree/master/proposals)
+2. [Python PEPs](https://www.python.org/dev/peps/)
