@@ -1,7 +1,7 @@
 * Author: Vadim Pisarevsky
 * Link: (Here is the link to the corresponding feature request should be provided)
 * Status: **Draft**  (the status can be **Draft**, **Open**, **WIP**, it can be **Done** or **Pending**, then the links to the corresponding pull request(s) should be supplied)
-* Platforms: which platforms the evolution request is applicable to (it can be particular CPU arch, GPU arch, OS etc.; it can be **Any** in the case of cross-platform algorithms etc.)
+* Platforms: which platforms the evolution request is applicable to (it can be particular CPU arch, GPU arch, OS etc.; it can be **All** in the case of cross-platform algorithms etc.)
 * Complexity: estimated complexity (certain amount of man-weeks, man-months etc.)
 
 ## Introduction
