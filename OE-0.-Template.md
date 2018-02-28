@@ -30,5 +30,6 @@ Usually, there are alternative solutions exist. What are they?
 
 Any references that you can mention in the text above; any additional links, such as bug reports, other related feature requests or evolution proposals etc.
 
+1. [OpenCV Bug Reports and Feature Requests](https://github.com/opencv/opencv/issues)
 1. [Swift Evolution Proposals](https://github.com/apple/swift-evolution/tree/master/proposals)
-2. [Python PEPs](https://www.python.org/dev/peps/)
+1. [Python PEPs](https://www.python.org/dev/peps/)
