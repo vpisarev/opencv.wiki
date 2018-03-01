@@ -6,13 +6,9 @@
 * Platforms: **All** (which platforms the evolution request is applicable to; it can be particular CPU arch, GPU arch, OS etc.; it can be **All** in the case of cross-platform algorithms etc.)
 * Complexity: N/A (estimated complexity; certain amount of man-weeks, man-months etc.)
 
-## Introduction
+## Introduction and Rationale
 
-put some description of what is proposed.
-
-## Rationale
-
-why it should be done, and what impact will it make on the library, community, world etc.
+put some description of what is proposed, why it should be done, and what impact will it make on the library, community, world etc.
 
 ## Proposed solution
 
