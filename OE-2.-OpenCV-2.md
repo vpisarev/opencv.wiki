@@ -6,13 +6,11 @@
 * Platforms: All
 * Complexity: a few man-weeks per year
 
-## Introduction
+## Introduction and Rationale
 
 This is intended to be a continuously updated meta-proposal, gathering information on what to do with OpenCV 2.4.x, which is in the maintenance mode for a few years already (since OpenCV 3.0).
 
-## Rationale
-
-OpenCV 2.4.x is still used by many people, that's why it's important to maintain it for some more time, as long as the required effort is reasonably low. 
+On the other hand, OpenCV 2.4.x is still used by many people, that's why it's important to maintain it for some more time, as long as the required effort is reasonably low. 
 
 ## Proposed solution
 
