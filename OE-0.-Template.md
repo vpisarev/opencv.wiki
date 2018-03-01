@@ -24,7 +24,7 @@ describe what effect will it have, how much changes we and our users will need t
 
 ## Possible alternatives
 
-Usually, there are alternative solutions exist. What are they?
+Usually, some alternative solutions for the stated problem exist. What are they?
 
 ## References
 
