@@ -10,9 +10,7 @@
 
 There is no new OpenCV 1.x versions for a long time already, but there is still the legacy C API. It's partly used in OpenCV itself (e.g. persistence, parts of calib3d etc.) and partly by very old user code. We generally want to get rid of all this functionality in the new versions of OpenCV.
 
-## Rationale
-
-C API is very old; it's not safe to use, it's verbose. We want to eliminate the use of this old API from OpenCV itself and encourage our users to do the same.
+C API is very old. It's not safe to use, it's verbose. We want to eliminate the use of this old API from OpenCV itself and encourage our users to do the same.
 
 ## Proposed solution
 
