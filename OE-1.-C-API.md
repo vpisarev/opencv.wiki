@@ -6,7 +6,7 @@
 * Platforms: All
 * Complexity: a few man-weeks
 
-## Introduction
+## Introduction and Rationale
 
 There is no new OpenCV 1.x versions for a long time already, but there is still the legacy C API. It's partly used in OpenCV itself (e.g. persistence, parts of calib3d etc.) and partly by very old user code. We generally want to get rid of all this functionality in the new versions of OpenCV.
 
